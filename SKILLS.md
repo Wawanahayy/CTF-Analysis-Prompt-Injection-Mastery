@@ -8,6 +8,17 @@ clone repository
 ```
 https://github.com/Wawanahayy/CTF-Analysis-Prompt-Injection-Mastery
 ```
++-- docs/
+|   +-- analisis.md # INFO ANALYZER
+|   +-- diagrams.md
+|   `-- examples.md # EXAMPLE
++-- techniques/
+|   `-- techniques.py # all teq guide
++-- analyzer.py
++-- LICENSE
++-- README.md  # all information details
+`-- SKILLS.md
+
 
 ## 1. Agent Identity
 
